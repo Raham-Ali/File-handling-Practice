@@ -1,0 +1,9 @@
+#include <iostream>
+#include <fstream>
+using namespace std;
+int main(){
+    ofstream Raham;
+    Raham.open("Raham.txt");
+    Raham<<"Welcome To Dera Bugti Sui";
+    return 0;
+}
