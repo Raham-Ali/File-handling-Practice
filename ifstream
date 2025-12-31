@@ -1,0 +1,14 @@
+#include <iostream>
+#include <fstream>
+using namespace std;
+
+int main() {
+   ifstream Raham;
+   Raham.open("Test.txt");
+   string name;
+   cout<<"Enter your Name"<<endl;
+   getline(cin,name);
+   cout<<"Your Friend Name Is "<<name;
+   Raham.close();
+   return 0;
+}
